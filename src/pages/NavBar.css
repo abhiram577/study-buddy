@@ -1,0 +1,102 @@
+/* frontend/src/Navbar.css — clean, emoji-free navbar */
+
+:root{
+  --muted: #58606a;
+  --text: #0f1724;
+  --accent-from: #7c3aed;
+  --accent-to: #06b6d4;
+}
+
+/* Navbar container */
+.sb-nav {
+  background: linear-gradient(180deg, rgba(255,255,255,0.72), rgba(255,255,255,0.86));
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.sb-nav-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Text-only logo */
+.sb-logo {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+}
+.logo-text {
+  font-size: 20px;
+  font-weight: 800;
+}
+
+/* Force-hide ANY leftover emoji spans from previous code */
+.logo-mark {
+  display: none !important;
+  content: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  visibility: hidden !important;
+  overflow: hidden !important;
+}
+
+/* Main navigation links */
+.sb-links {
+  margin-left: 20px;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  flex: 1;
+}
+
+.sb-links a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.sb-links a:hover {
+  background: #f7f9ff;
+  color: var(--text);
+}
+
+/* Auth buttons */
+.sb-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.sb-login {
+  text-decoration: none;
+  color: var(--muted);
+  padding: 8px 10px;
+}
+
+.sb-cta {
+  text-decoration: none;
+  background: linear-gradient(90deg, var(--accent-from), var(--accent-to));
+  color: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+  .sb-links {
+    display: none;
+  }
+}
